@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 3</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Cadastro de usuário</h1>
+    
+    <form id="formulario">
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome" required>
+
+        <label for="idade">Idade:</label>
+        <input type="number" name="idade" id="idade" required>
+
+        <label for="cidade">Cidade:</label>
+        <select name="cidade" id="cidade" required>
+            <option value="londrina">Londrina</option>
+            <option value="cambe">Cambé</option>
+            <option value="sao-paulo">São Paulo</option>
+        </select>    
+        
+        <button type="submit" id="enviar">Enviar</button>
+    </form>
+
+    <p id="resultado"></p>
+</body>
+</html>
